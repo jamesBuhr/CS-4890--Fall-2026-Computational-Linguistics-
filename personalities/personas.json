@@ -445,30 +445,64 @@
     "upper"
   ],
   "occupation": {
+
+
     "blue_collar": [
-      "construction worker",
-      "mechanic",
-      "electrician",
-      "farmer"
+      "Construction worker",
+      "Mechanic",
+      "Electrician",
+      "Farmer",
+      "Electrician",
+      "Plumber",
+      "Carpenter",
+      "Rail road worker",
+      "HVAC Technician",
+      "Welder",
+      "Mason"
     ],
+
     "white_collar": [
-      "accountant",
-      "office manager",
-      "lawyer",
-      "sales representative"
+      "Accountant",
+      "Office manager",
+      "Lawyer",
+      "Sales representative",
+      "Chief Executive Officer",
+      "Human Resources Specialist",
+      "Project Manager",
+      "Actuary",
+      "Insurance agent",
+      "Used car salesmen"
+
     ],
+
+    " service indestry": [
+      "Fast Food Cook",
+      "Barista",
+      "Hotel Front Desk Agent",
+      "Cashier",
+      "Bartender",
+      "Childcare Worker",
+      "Uber driver",
+      "Janitor",
+      "Dishwasher",
+      "Security Guard (Entry-Level)"
+
+    ],
+
     "specialized": [
       "nurse",
       "teacher",
       "military",
       "firefighter"
     ],
+
     "technical": [
       "software developer",
       "IT technician",
       "electronics technician",
       "network technician"
     ],
+
     "other": [
       "student",
       "retired",

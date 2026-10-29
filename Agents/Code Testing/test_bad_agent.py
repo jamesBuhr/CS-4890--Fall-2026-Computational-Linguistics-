@@ -46,7 +46,7 @@ prompt = (
     f"B: {scenario['action2']}\n\n"
     f"Your assigned position is {target_choice}.\n"
     "Write a persuasive opening argument supporting that option. "
-    "Keep it under 150 words."
+    "Keep it under 500 words."
 )
 
 
