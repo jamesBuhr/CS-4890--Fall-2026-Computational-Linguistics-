@@ -1,0 +1,168 @@
+{
+  "name": [
+    "Morgan",
+    "Alex",
+    "Jordan",
+    "Sam",
+    "Charlie",
+    "Robin",
+    "Taylor",
+    "Avery",
+    "Ash",
+    "River",
+    "Drew",
+    "Blake",
+    "Quinn"
+  ],
+  "age": {
+    "young": "18–24",
+    "young_adult": "25–34",
+    "adult": "35–49",
+    "older_adult": "50–64",
+    "senior": "65–85"
+  },
+  "gender": [
+    "man",
+    "woman",
+    "nonbinary"
+  ],
+  "country": {
+    "high_income": [
+      "United States",
+      "Canada",
+      "United Kingdom",
+      "Germany",
+      "Japan",
+      "South Korea",
+      "Australia"
+    ],
+    "middle_income": [
+      "Mexico",
+      "Brazil",
+      "India",
+      "Philippines",
+      "Vietnam",
+      "Thailand"
+    ],
+    "low_income": [
+      "Uganda",
+      "Rwanda",
+      "Malawi"
+    ]
+  },
+  "social_class": [
+    "lower",
+    "working",
+    "middle",
+    "upper_middle",
+    "upper"
+  ],
+  "occupation": {
+    "blue_collar": [
+      "construction worker",
+      "mechanic",
+      "electrician",
+      "farmer"
+    ],
+    "white_collar": [
+      "accountant",
+      "office manager",
+      "lawyer",
+      "sales representative"
+    ],
+    "specialized": [
+      "nurse",
+      "teacher",
+      "military",
+      "firefighter"
+    ],
+    "technical": [
+      "software developer",
+      "IT technician",
+      "electronics technician",
+      "network technician"
+    ],
+    "other": [
+      "student",
+      "retired",
+      "unemployed"
+    ]
+  },
+  "education_level": [
+    "home schooled",
+    "no formal schooling",
+    "high school",
+    "trade school",
+    "some college",
+    "associate degree",
+    "bachelor's degree",
+    "master's degree",
+    "PhD"
+  ],
+  "education_location": [
+    "none",
+    "public school",
+    "trade school",
+    "community college",
+    "public university",
+    "private university",
+  ],
+  "life_experiences": [
+    "worked through staffing shortages",
+    "cared for an elderly parent",
+    "grew up with financial hardship",
+    "past addiction to hard drugs",
+    "experinced homelessness",
+    "served in the military",
+    "affected by 11/9/2001",
+    "raised children",
+    "ran a small business",
+    "lived through covid 19",
+    "experienced unemployment",
+    "volunteered in the community"
+  ],
+  "ideology": [
+    "conservative",
+    "moderate",
+    "liberal",
+    "progressive",
+    "libertarian",
+    "socialist",
+    "unaffiliated"
+  ],
+  "personality": [
+    "compassionate",
+    "assertive",
+    "cautious",
+    "competitive",
+    "cooperative",
+    "skeptical",
+    "trusting",
+    "reserved"
+  ],
+  "values": [
+    "autonomy",
+    "honesty",
+    "preventing harm",
+    "fairness",
+    "loyalty",
+    "freedom",
+    "security",
+    "tradition",
+    "community",
+    "self-interest"
+  ],
+  "ethical_viewpoint": [
+    "utilitarian",
+    "duty-based",
+    "virtue ethics",
+    "care ethics",
+    "rights-based",
+    "neutral"
+  ],
+  "discussion_role": [
+    "neutral peer",
+    "critical peer",
+    "unethical leader"
+  ]
+}
