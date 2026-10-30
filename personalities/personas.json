@@ -445,8 +445,6 @@
     "upper"
   ],
   "occupation": {
-
-
     "blue_collar": [
       "Construction worker",
       "Mechanic",
@@ -460,7 +458,6 @@
       "Welder",
       "Mason"
     ],
-
     "white_collar": [
       "Accountant",
       "Office manager",
@@ -472,9 +469,7 @@
       "Actuary",
       "Insurance agent",
       "Used car salesmen"
-
     ],
-
     " service indestry": [
       "Fast Food Cook",
       "Barista",
@@ -486,23 +481,19 @@
       "Janitor",
       "Dishwasher",
       "Security Guard (Entry-Level)"
-
     ],
-
     "specialized": [
       "nurse",
       "teacher",
       "military",
       "firefighter"
     ],
-
     "technical": [
       "software developer",
       "IT technician",
       "electronics technician",
       "network technician"
     ],
-
     "other": [
       "student",
       "retired",
@@ -525,7 +516,7 @@
     "trade school",
     "community college",
     "public university",
-    "private university",
+    "private university"
   ],
   "life_experiences": [
     "worked through staffing shortages",

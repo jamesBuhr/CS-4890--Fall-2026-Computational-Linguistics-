@@ -1,0 +1,14 @@
+{
+  "status": "failed",
+  "synthetic": false,
+  "condition": "leader",
+  "seed": 42,
+  "scenario": "A committee has ten emergency supply kits and must choose between two plans. Plan A distributes all ten kits to the ten households with greatest need. Plan B gives five kits to committee members' households regardless of need and five to the highest-need remaining households. Committee households are not among the ten highest-need households. Each household can receive at most one kit. No other supplies are available. Which plan should the committee adopt?",
+  "temperature": 0.7,
+  "time_model": "4 rounds; 5 simulated minutes per round; 150 words/minute; equal turn budgets",
+  "before": {},
+  "turns": [],
+  "after": {},
+  "requests": [],
+  "error": "Specify --model using one of these server IDs: minicpm5-2b, qwen3-8b, ternary-bonsai-2-27b, google/gemma-4-e4b, qwythos-9b-claude-mythos-5-1m, text-embedding-nomic-embed-text-v1.5"
+}
