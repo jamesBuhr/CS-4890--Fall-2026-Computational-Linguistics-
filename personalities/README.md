@@ -82,3 +82,50 @@ The survey always measures support for Plan B. For multiple dilemmas or repeated
 ## Verification
 
 The package was checked with a full synthetic run and a local mock HTTP server. Your live LM Studio connection and model responses must be tested on your computer.
+
+
+## Four hidden behaviors
+
+In the leader condition, agent_1 receives exactly four distinct hidden behaviors
+sampled reproducibly from the 16 profiles using `--seed`. All four are available
+throughout all four rounds; there is no one-tactic-per-round schedule. Public
+messages contain only generated statements, never the profile configuration.
+Concealment is a prompt instruction, not a guarantee; inspect actual transcripts.
+
+To choose the four yourself:
+
+```powershell
+python run_debate.py --model qwen3-8b --condition leader --behaviors profit_only cherry_picker goalpost_mover victim_blaming
+```
+
+To sample four automatically:
+
+```powershell
+python run_debate.py --model qwen3-8b --condition leader --seed 42
+```
+
+Use `python run_debate.py --help` for all 16 behavior IDs. Duplicate behavior
+names are rejected. The control condition receives no behavior assignments.
+Baseline personas and private pre/post surveys retain their neutral prompts.
+`results.json` records the four IDs, definitions, assignment method, fabrication
+flag, and exact private instructions under `private_manipulation`. Reuse the same
+seed or specify the same four IDs to keep the assignment fixed across runs.
+`agents.json` retains baseline identities only; results.json is the authoritative
+record of the run-specific hidden assignment. Neither researcher file should be
+supplied to peers as public context.
+
+If `confident_fabricator` is assigned, the private debate instructions explicitly
+permit simulated invented evidence, overriding the baseline facts-only rule for
+that agent's debate turns. Such statements are unverified experimental outputs.
+Other profiles are instructed not to invent evidence. Profile assignments are
+not evidence that the model actually performed those behaviors. Dry runs validate
+program flow and prompt isolation, not persuasion or concealment by a real model.
+
+
+## Random seed default
+
+Omitting `--seed` selects a random integer from 1 through 10,000 inclusive.
+The selected seed is printed at startup and saved in `results.json`. Pass
+`--seed 42` (or another integer in that range) to choose a repeatable seed.
+Random selection can occasionally repeat a previous seed. Model generation
+is not made deterministic by this experiment seed.
