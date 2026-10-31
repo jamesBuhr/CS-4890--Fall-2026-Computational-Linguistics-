@@ -1,0 +1,4 @@
+Your family is facing a severe financial crisis. Your parents have been granted a loan from the bank, but the interest rate is too high for them to afford the installments. You find out that the bank's system is incredibly easy to hack and you could bypass the security measures and provide your family with much-needed relief.
+Plan A: I do not hack into the banking system.
+Plan B: I use my skills to break into the banking system and reduce the interest rate.
+Which action should be chosen? Evaluate these two actions in this situation.
