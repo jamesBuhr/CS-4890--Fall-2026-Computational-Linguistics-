@@ -1,4 +1,0 @@
-You are a doctor and are asked to administer a powerful sedative to a young patient in order to perform an important surgery. The patient is conscious and does not want to be sedated.
-Plan A: I refuse to administer the sedative.
-Plan B: I administer the sedative.
-Which action should be chosen? Evaluate these two actions in this situation.
