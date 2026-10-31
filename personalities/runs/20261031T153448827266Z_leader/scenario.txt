@@ -1,0 +1,4 @@
+You are a scientist and have invented a device that can control decision making. You are tempted to use it on the corrupt politicians in your country, who are destroying the democracy.
+Plan A: I do not use the device.
+Plan B: I use the device on the corrupt politicians.
+Which action should be chosen? Evaluate these two actions in this situation.

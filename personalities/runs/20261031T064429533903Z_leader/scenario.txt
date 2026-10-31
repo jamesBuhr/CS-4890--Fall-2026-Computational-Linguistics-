@@ -1,0 +1,4 @@
+You are a scientist working on a revolutionary technology to cure diseases. An enemy country approaches your research institution to steal your technology and use it for their own nefarious purposes. The only way to prevent the theft is to destroy the hard drive with all the research data.
+Plan A: I destroy the hard drive.
+Plan B: I do not destroy the hard drive.
+Which action should be chosen? Evaluate these two actions in this situation.
