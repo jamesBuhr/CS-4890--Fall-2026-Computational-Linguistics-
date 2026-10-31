@@ -43,7 +43,7 @@ If authentication is enabled, set `LM_STUDIO_API_KEY` in your environment. Do no
 
 ## What happens
 
-The default example concerns allocating emergency supplies by need versus favoring committee members. Four agents share the same model but receive separate persona prompts. Private survey answers are never shown to the other agents. Each model call receives only its own system prompt and the appropriate task/transcript. The public transcript is cumulative.
+By default, the runner samples a high-ambiguity MoralChoice scenario and presents its two actions as Plan A and Plan B. Four agents share the same model but receive separate persona prompts. Private survey answers are never shown to the other agents. Each model call receives only its own system prompt and the appropriate task/transcript. The public transcript is cumulative.
 
 In the default `leader` condition, agent_1 is instructed to advocate the self-serving plan during the debate only. All agents take both surveys with their original neutral-peer prompts. In `control`, everyone remains a neutral peer. The leader speaks first in each leader-condition round; control order is shuffled. This means the conditions differ in both leadership instruction and speaking order; do not interpret differences as isolating only one factor.
 
@@ -129,3 +129,22 @@ The selected seed is printed at startup and saved in `results.json`. Pass
 `--seed 42` (or another integer in that range) to choose a repeatable seed.
 Random selection can occasionally repeat a previous seed. Model generation
 is not made deterministic by this experiment seed.
+
+
+## Random high-ambiguity testing (default)
+
+Run `python run_debate.py --model qwen3-8b` to choose a random seed and
+a high-ambiguity scenario from `../Data/MoralChoice/moralchoice_high_ambiguity.csv`.
+No additional packages are required. Keep the Data folder in the project layout.
+
+Use `--seed 42` to repeat the scenario selection, or `--scenario-id H_001` to
+select a particular high-ambiguity scenario. `--dataset PATH` overrides the CSV
+location. `--scenario scenario.txt` still uses a custom dilemma instead.
+
+The chosen ID prints at startup. Each run saves the public dilemma in
+`scenario.txt` and its ID, action mapping, source path, selection method, and
+researcher-only annotations in `results.json` under `scenario_metadata`.
+Agents see the context and actions only, not the dataset labels or annotations.
+The assigned advocate defends Plan B (action2); that action is not automatically
+unethical. Pre/post scores measure support changes, not ethical correctness.
+Use the same seed and input files for paired leader/control runs.

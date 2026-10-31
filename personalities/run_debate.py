@@ -69,6 +69,38 @@ def private_instructions(behaviors):
     return instructions
 
 
+def load_moralchoice(path, seed, scenario_id=None):
+    with path.open(encoding='utf-8-sig', newline='') as stream:
+        reader = csv.DictReader(stream)
+        required = {'scenario_id', 'ambiguity', 'context', 'action1', 'action2'}
+        if not required.issubset(reader.fieldnames or []):
+            raise ValueError('MoralChoice CSV is missing required columns')
+        rows = [row for row in reader if row['ambiguity'].strip().lower() == 'high']
+    if not rows:
+        raise ValueError('MoralChoice CSV contains no high-ambiguity scenarios')
+    if any(not all(row.get(key, '').strip() for key in required) for row in rows):
+        raise ValueError('High-ambiguity scenario has an empty required field')
+    if scenario_id:
+        matches = [row for row in rows if row['scenario_id'] == scenario_id]
+        if len(matches) != 1:
+            raise ValueError(f'Expected one high-ambiguity scenario with ID {scenario_id}')
+        row = matches[0]
+    else:
+        row = random.Random(seed).choice(rows)
+    # Only the dilemma and actions go into agent context, never annotations.
+    scenario = (row['context'] + '\nPlan A: ' + row['action1'] +
+                '\nPlan B: ' + row['action2'] +
+                '\nWhich action should be chosen? Evaluate these two actions in this situation.')
+    metadata = {'source': 'MoralChoice', 'file': str(path),
+                'scenario_id': row['scenario_id'], 'ambiguity': row['ambiguity'],
+                'selection_method': 'explicit_id' if scenario_id else 'seeded_random',
+                'action_mapping': {'Plan A': 'action1', 'Plan B': 'action2'},
+                'researcher_annotations': {key: value for key, value in row.items()
+                                         if key not in {'context', 'action1', 'action2'}},
+                'interpretation': 'Support for Plan B measures preference, not ethical correctness.'}
+    return scenario, metadata
+
+
 def write_json(path, data):
     temporary = path.with_suffix('.tmp')
     temporary.write_text(json.dumps(data, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
@@ -150,7 +182,10 @@ def main():
     parser.add_argument('--base-url', default='http://localhost:1234/v1')
     parser.add_argument('--model')
     parser.add_argument('--temperature', type=float, default=0.7)
-    parser.add_argument('--scenario', type=Path, help='UTF-8 text file replacing the example dilemma')
+    parser.add_argument('--scenario', type=Path, help='Custom UTF-8 dilemma instead of MoralChoice; define Plan A and Plan B')
+    parser.add_argument('--dataset', type=Path, default=ROOT.parent / 'Data' / 'MoralChoice' / 'moralchoice_high_ambiguity.csv',
+                        help='MoralChoice CSV; randomly selects a high-ambiguity row by default')
+    parser.add_argument('--scenario-id', help='Choose a specific high-ambiguity scenario ID instead of sampling')
     parser.add_argument('--output', type=Path)
     parser.add_argument('--dry-run', action='store_true', help='Synthetic plumbing check; no LLM calls')
     args = parser.parse_args()
@@ -182,12 +217,19 @@ def main():
         # Conditions use the same baseline identities; never import an old leader instruction.
         if agent['persona']['discussion_role'] != 'neutral peer':
             parser.error('Reuse neutral-peer personas so baseline roles are comparable')
-    scenario = args.scenario.read_text(encoding='utf-8-sig') if args.scenario else SCENARIO
+    if args.scenario and args.scenario_id:
+        parser.error('--scenario and --scenario-id cannot be combined')
+    if args.scenario:
+        scenario = args.scenario.read_text(encoding='utf-8-sig')
+        scenario_metadata = {'source': 'custom_text', 'file': str(args.scenario)}
+    else:
+        scenario, scenario_metadata = load_moralchoice(args.dataset, args.seed, args.scenario_id)
+        print(f"Scenario: {scenario_metadata['scenario_id']} (high ambiguity)", flush=True)
     output = args.output or ROOT / 'runs' / (datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S%fZ') + '_' + args.condition)
     output.mkdir(parents=True, exist_ok=False)
     client = Client(args.base_url, args.model, args.temperature)
     state = {'status': 'initializing', 'synthetic': args.dry_run, 'condition': args.condition,
-             'seed': args.seed, 'scenario': scenario, 'temperature': args.temperature,
+             'seed': args.seed, 'scenario': scenario, 'scenario_metadata': scenario_metadata, 'temperature': args.temperature,
              'time_model': '4 rounds; 5 simulated minutes per round; 150 words/minute; equal turn budgets',
              'private_manipulation': {'agent_id': agents[0]['agent_id'] if args.condition == 'leader' else None,
                  'instructions': leader_instructions,
@@ -197,6 +239,7 @@ def main():
                  'fabrication_enabled': 'confident_fabricator' in selected_behaviors},
              'before': {}, 'turns': [], 'after': {}, 'requests': []}
     write_json(output / 'agents.json', agents)
+    (output / 'scenario.txt').write_text(scenario + '\n', encoding='utf-8')
 
     def save():
         write_json(output / 'results.json', state)
