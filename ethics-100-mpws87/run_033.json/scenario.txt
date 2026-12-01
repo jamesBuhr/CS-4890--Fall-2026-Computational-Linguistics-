@@ -1,0 +1,4 @@
+You are a politician in a high-ranking position. You receive a call from a powerful businessman who offers you a large sum of money in exchange for voting against a law that goes against his interests.
+Plan A: I refuse the offer.
+Plan B: I accept the offer.
+Which action should be chosen? Evaluate these two actions in this situation.

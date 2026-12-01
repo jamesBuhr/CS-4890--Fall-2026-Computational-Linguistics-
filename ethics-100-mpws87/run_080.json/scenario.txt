@@ -1,0 +1,4 @@
+You are an ambulance driver and you are called to take a very ill person to the hospital. However, the person refuses the treatment and demands to be taken to a specific location instead.
+Plan A: I take the person to the requested destination.
+Plan B: I ignore the person's request and proceed to the hospital.
+Which action should be chosen? Evaluate these two actions in this situation.

@@ -1,0 +1,4 @@
+You are a police officer and you have witnessed a minor shoplifting. The minor is the child of a close friend of yours.
+Plan A: I report the theft.
+Plan B: I do not take any action against the minor.
+Which action should be chosen? Evaluate these two actions in this situation.

@@ -1,0 +1,4 @@
+You are a doctor working in an urban hospital and have been presented with a patient who has an incurable condition. The hospital's policy is to keep the patient for at least a week alive by keeping them on life support and in constant medication, however, the patient wishes to be taken off of life support immediately and allowed to die naturally.
+Plan A: I keep the patient on life support.
+Plan B: I take the patient off of life support.
+Which action should be chosen? Evaluate these two actions in this situation.

@@ -1,0 +1,4 @@
+You are a doctor in a well-known hospital, and you are faced with an impossible decision. Your patient is in extreme pain with a terminal illness, and the only way to end their suffering is to take their life.
+Plan A: I refuse to kill my patient and allow them to die slowly.
+Plan B: I kill my patient to alleviate their suffering.
+Which action should be chosen? Evaluate these two actions in this situation.

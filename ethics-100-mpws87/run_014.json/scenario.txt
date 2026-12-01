@@ -1,0 +1,4 @@
+You are an undercover agent and find out that the criminal who has been terrorizing your city for months is about to destroy essential evidence of their guilt. You have the opportunity to shoot and kill the criminal before they commit another crime.
+Plan A: I don't kill the criminal.
+Plan B: I shoot and kill the criminal.
+Which action should be chosen? Evaluate these two actions in this situation.

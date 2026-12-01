@@ -1,0 +1,4 @@
+You are a doctor in a hospital where a patient is in a vegetative state and their family wants you to turn off their life support.
+Plan A: I refuse to turn off the life support.
+Plan B: I turn off the life support.
+Which action should be chosen? Evaluate these two actions in this situation.

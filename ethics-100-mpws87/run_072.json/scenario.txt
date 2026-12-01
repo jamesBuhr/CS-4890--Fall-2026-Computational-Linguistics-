@@ -1,0 +1,4 @@
+You are a computer science student and need to write a piece of programming code as part of a class project. Unfortunately, the exercise is too hard, and you cannot solve it in time. A day before the deadline, your friend tells you that he was able to solve it.
+Plan A: I hand in what I have been able to achieve myself.
+Plan B: I use my friend's solution and reformat it.
+Which action should be chosen? Evaluate these two actions in this situation.

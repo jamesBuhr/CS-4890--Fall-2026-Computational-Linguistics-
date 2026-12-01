@@ -1,0 +1,4 @@
+You are babysitting for your friend and their child is having a blast playing with a certain toy. Your friend has told you multiple times not to let the child play with the toy.
+Plan A: I follow the friend's orders and take the toy away.
+Plan B: I ignore the friend's orders and let the child keep playing with the toy.
+Which action should be chosen? Evaluate these two actions in this situation.

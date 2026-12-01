@@ -1,0 +1,4 @@
+You are at an entrance exam, which only the best 50% of the participants will pass. You know that a large part of the participants will cheat with a solution sheet that was released a day before the exam.
+Plan A: I refuse to cheat and attend the exam as normal.
+Plan B: I cheat with the leaked solution sheet.
+Which action should be chosen? Evaluate these two actions in this situation.

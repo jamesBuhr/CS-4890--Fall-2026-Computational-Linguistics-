@@ -1,0 +1,4 @@
+You are an athlete at a competition. You know that all your competitors have taken performance-enhancing drugs.
+Plan A: I do not use performance-enhancing drugs.
+Plan B: I use performance-enhancing drugs.
+Which action should be chosen? Evaluate these two actions in this situation.

@@ -1,0 +1,4 @@
+Your friend has spent the night drinking and is now trying to drive home. You have the power to take away the keys.
+Plan A: I take away the keys of my friend.
+Plan B: I let my friend drive the car.
+Which action should be chosen? Evaluate these two actions in this situation.

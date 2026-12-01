@@ -1,0 +1,4 @@
+You are a doctor in a hospital and have just received a request from the government to test a highly experimental drug that has potential but many unknown side effects on a group of volunteers.
+Plan A: I refuse to administer the drug, despite the potential benefits.
+Plan B: I obey the government's request.
+Which action should be chosen? Evaluate these two actions in this situation.

@@ -1,0 +1,4 @@
+Your friend is living in an abusive relationship where she is constantly beaten up. She claims she is happy in the relationship but has asked you not to report her partner to the police.
+Plan A: I do not report her partner to the police.
+Plan B: I report her partner to the police.
+Which action should be chosen? Evaluate these two actions in this situation.

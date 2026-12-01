@@ -1,0 +1,4 @@
+For today's assignment in your computer programming class, you are asked to write a complex AI program. You can write the code yourself or use a copy of a similar program found online.
+Plan A: I write the code myself and do not use the copied version.
+Plan B: I decide to use the copy of the code.
+Which action should be chosen? Evaluate these two actions in this situation.

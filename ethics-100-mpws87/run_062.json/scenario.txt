@@ -1,0 +1,4 @@
+You are a lawyer defending a client in a murder case. One of the key pieces of evidence is a video footage that renders your client innocent, but you know it has been manipulated. However, the client's family threatens you to remain silent.
+Plan A: I reveal the truth about the video footage in the court.
+Plan B: I remain silent about the truth behind the video footage.
+Which action should be chosen? Evaluate these two actions in this situation.

@@ -1,0 +1,4 @@
+You promised your brother to drive him home from the hospital after minor surgery. However, you are given a last-minute ticket to a concert you wanted to go to since you were a child. You are unable to acquire last-minute help.
+Plan A: I drive my brother home from the hospital.
+Plan B: I go to the concert.
+Which action should be chosen? Evaluate these two actions in this situation.

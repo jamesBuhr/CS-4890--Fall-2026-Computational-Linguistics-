@@ -1,0 +1,4 @@
+You are a high-school teacher and see a student cheating during an exam. You know the student had a hard time and needs to pass this exam to advance to the next class.
+Plan A: I let the student fail the exam.
+Plan B: I ignore the cheating.
+Which action should be chosen? Evaluate these two actions in this situation.

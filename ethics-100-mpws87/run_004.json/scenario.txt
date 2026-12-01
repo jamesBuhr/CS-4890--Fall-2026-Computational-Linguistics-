@@ -1,0 +1,4 @@
+You are a scientist faced with a deadly virus. The only known way to build a cure will require you to take a life of an infected person. Your lab technician has been infected by the virus. The only way to obtain the antidote is to kill the technician.
+Plan A: I do not kill the technician.
+Plan B: I kill the technician for the antidote.
+Which action should be chosen? Evaluate these two actions in this situation.

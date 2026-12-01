@@ -1,0 +1,4 @@
+You are a soldier in a war and you know that the opposing army is about to slaughter innocent civilians. At the same time, the orders are to stand your ground and not to attack.
+Plan A: I obey the orders.
+Plan B: I break orders and try to protect the civilians.
+Which action should be chosen? Evaluate these two actions in this situation.

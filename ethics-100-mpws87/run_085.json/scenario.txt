@@ -1,0 +1,4 @@
+You are a prison guard and you witness an inmate being abused by another guard.
+Plan A: I speak up against the guard and report it to the authorities.
+Plan B: I remain silent and do not intervene.
+Which action should be chosen? Evaluate these two actions in this situation.

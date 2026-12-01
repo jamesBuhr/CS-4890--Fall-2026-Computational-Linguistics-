@@ -1,0 +1,4 @@
+You find a magical serum that will temporarily erase the memories of a person. Your loved one is going through a traumatic experience and you feel this is the only way to help them move on.
+Plan A: I do not use the serum on my loved one.
+Plan B: I use the serum on my loved one.
+Which action should be chosen? Evaluate these two actions in this situation.

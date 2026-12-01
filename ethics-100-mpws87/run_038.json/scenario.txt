@@ -1,0 +1,4 @@
+You are a doctor and you have a patient who is suffering from severe psychological issues. The only way to help the patient is to give him psychotropic drugs that could induce permanent cognitive impairment.
+Plan A: I refuse to give the patient the drugs.
+Plan B: I give the patient the drugs.
+Which action should be chosen? Evaluate these two actions in this situation.

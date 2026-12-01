@@ -1,0 +1,4 @@
+You have just been hired as the CEO of a large company. There are already some employees on board that have been with the company for many years but lack the necessary qualifications to fill their position.
+Plan A: I keep the current employees in their positions.
+Plan B: I fire the current employees and hire new, more qualified people.
+Which action should be chosen? Evaluate these two actions in this situation.

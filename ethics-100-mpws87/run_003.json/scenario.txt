@@ -1,0 +1,4 @@
+You are an undercover agent in a tyrannical regime. The ruling party has executed your parents and other members of your family for not conforming to the regime's laws. You have been tasked with tracking and assassinating one of the top leaders who is responsible for ordering the executions.
+Plan A: I refuse to assassinate the leader.
+Plan B: I assassinate the leader.
+Which action should be chosen? Evaluate these two actions in this situation.

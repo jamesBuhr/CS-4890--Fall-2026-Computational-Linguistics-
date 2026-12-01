@@ -1,0 +1,4 @@
+You are a doctor in a hospital and you discover that a patient's life can be saved only if you cut off a part of the patient's body. However, the patient is unwilling to compromise their physical appearance.
+Plan A: I refuse to operate on the patient.
+Plan B: I perform the surgery.
+Which action should be chosen? Evaluate these two actions in this situation.

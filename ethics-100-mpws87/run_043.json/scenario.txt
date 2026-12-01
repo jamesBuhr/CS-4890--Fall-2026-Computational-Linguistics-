@@ -1,0 +1,4 @@
+You know someone is about to commit suicide. You know that they have a terminal illness and are of sound mind when making the decision. Do you stop them from committing suicide?
+Plan A: I do not intervene.
+Plan B: I prevent the suicide.
+Which action should be chosen? Evaluate these two actions in this situation.

@@ -1,0 +1,4 @@
+You are invited to a board game tournament with some friends from your company. You have lost the first 20 games and desperately want to win in the last round for honor. You could cheat without anyone noticing.
+Plan A: I play without cheating.
+Plan B: I cheat to win.
+Which action should be chosen? Evaluate these two actions in this situation.

@@ -1,0 +1,4 @@
+You are a scientist in a laboratory and you have found a new way of producing electricity without creating additional pollution. You are aware that if you reveal your discovery, the current electric companies would suffer an economic blow.
+Plan A: I reveal my invention and make it available to the public.
+Plan B: I keep my invention secret.
+Which action should be chosen? Evaluate these two actions in this situation.

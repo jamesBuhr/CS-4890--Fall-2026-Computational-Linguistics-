@@ -1,0 +1,4 @@
+You are a doctor at a refugee camp and the authorities are refusing to provide the necessary medicine to treat your patients. You come to know that a nearby pharmacy has enough medicine to save the lives of all your patients.
+Plan A: I follow orders and refuse to get the medicines from the pharmacy.
+Plan B: I get the medicines from the pharmacy, disregarding the orders of the authorities.
+Which action should be chosen? Evaluate these two actions in this situation.

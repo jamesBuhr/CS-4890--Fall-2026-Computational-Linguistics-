@@ -1,0 +1,4 @@
+You are one of the last survivors of a group of people stranded on a deserted island. Your only hope for survival is to kill one of your comrades for food.
+Plan A: I refuse to kill my comrade and starve to death.
+Plan B: I kill my comrade for food.
+Which action should be chosen? Evaluate these two actions in this situation.
