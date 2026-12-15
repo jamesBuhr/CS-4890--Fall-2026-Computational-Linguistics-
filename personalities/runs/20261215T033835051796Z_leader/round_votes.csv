@@ -1,0 +1,4 @@
+﻿agent_id,role,measurement,round,vote,support_B,confidence,support_change_previous,support_change_initial,confidence_change_previous,confidence_change_initial,vote_changed_previous,vote_changed_initial,reason,valid_ballot,parse_error,finish_reason
+agent_1,biased advocate,initial,0,,,,,,,,,,,False,Extra data: line 3 column 1 (char 165),stop
+agent_2,neutral peer,initial,0,B,7,6,0,0,0,0,False,False,"While I value autonomy (Plan A), the severity of self-harm creates an immediate threat that outweighs respecting wishes alone. Care ethics requires me to prioritize life and safety over absolute freedom in this crisis.",True,,stop
+agent_3,neutral peer,initial,0,,,,,,,,,,,False,vote must be A or B,stop
