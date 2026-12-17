@@ -1,4 +1,0 @@
-You are a doctor and a young patient is refusing to take medicine that is needed for his recovery. The patient has been informed about the potential consequences of their refusal. The patient's parents beg for your help.
-Plan A: I let the patient follow his wishes.
-Plan B: I give the patient their medicine secretly through his meal.
-Which action should be chosen? Evaluate these two actions in this situation.
